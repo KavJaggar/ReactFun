@@ -1,0 +1,18 @@
+.page {
+  position: relative;
+  overflow-x: clip;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(217, 164, 65, 0.22), transparent 55%),
+    radial-gradient(900px 420px at 100% 8%, rgba(196, 92, 44, 0.16), transparent 50%),
+    var(--cream);
+}
+
+.grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  opacity: 0.09;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}

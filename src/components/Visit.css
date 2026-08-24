@@ -1,0 +1,86 @@
+.visit {
+  padding: 0 1.75rem var(--space-2xl);
+}
+
+.visit__card {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 3rem;
+  padding: 3rem;
+  border-radius: 2rem;
+  background:
+    linear-gradient(135deg, rgba(196, 92, 44, 0.16), transparent 42%),
+    var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-soft);
+}
+
+.visit__card h2 {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  margin: 0.8rem 0 1rem;
+  max-width: 10ch;
+}
+
+.visit__card p {
+  color: var(--muted);
+  max-width: 36ch;
+}
+
+.visit__form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem 1.1rem;
+}
+
+.visit__form label {
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.visit__full {
+  grid-column: 1 / -1;
+}
+
+.visit__form input,
+.visit__form textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: rgba(243, 231, 216, 0.5);
+  border-radius: 0.9rem;
+  padding: 0.9rem 1rem;
+  color: var(--ink);
+  resize: vertical;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 1rem;
+}
+
+.visit__form input:focus,
+.visit__form textarea:focus {
+  outline: 2px solid rgba(196, 92, 44, 0.35);
+  border-color: transparent;
+}
+
+.visit__submit {
+  grid-column: 1 / -1;
+  justify-self: start;
+  margin-top: 0.4rem;
+}
+
+@media (max-width: 860px) {
+  .visit__card {
+    grid-template-columns: 1fr;
+    padding: 1.6rem;
+    gap: 1.6rem;
+  }
+
+  .visit__form {
+    grid-template-columns: 1fr;
+  }
+}

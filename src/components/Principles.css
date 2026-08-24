@@ -1,0 +1,52 @@
+.principles {
+  padding: 0 1.75rem var(--space-2xl);
+}
+
+.principles__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: var(--espresso);
+  color: var(--paper);
+  border-radius: 2rem;
+  overflow: hidden;
+}
+
+.principles__inner article {
+  padding: 2.6rem 2.1rem;
+  border-right: 1px solid rgba(251, 244, 235, 0.1);
+}
+
+.principles__inner article:last-child {
+  border-right: none;
+}
+
+.principles__inner span {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: var(--amber);
+  margin-bottom: 1.4rem;
+}
+
+.principles__inner h3 {
+  font-size: 2rem;
+  margin-bottom: 0.9rem;
+}
+
+.principles__inner p {
+  color: rgba(251, 244, 235, 0.72);
+  font-weight: 300;
+}
+
+@media (max-width: 800px) {
+  .principles__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .principles__inner article {
+    border-right: none;
+    border-bottom: 1px solid rgba(251, 244, 235, 0.1);
+  }
+}

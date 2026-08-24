@@ -1,0 +1,48 @@
+.journal__list {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.note {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 0.7rem;
+  background: rgba(251, 244, 235, 0.55);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  transition: transform 0.4s var(--ease), background 0.4s var(--ease);
+}
+
+.note:hover {
+  transform: translateX(6px);
+  background: var(--paper);
+}
+
+.note img {
+  width: 100%;
+  height: 8.5rem;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.note h3 {
+  font-size: 1.8rem;
+  margin: 0.45rem 0 0.5rem;
+}
+
+.note p:last-child {
+  color: var(--muted);
+  max-width: 52ch;
+}
+
+@media (max-width: 700px) {
+  .note {
+    grid-template-columns: 1fr;
+  }
+
+  .note img {
+    height: 12rem;
+  }
+}
